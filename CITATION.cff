@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these structures, please cite this dataset."
+title: "New putative global minima for modified-Dzugutov, Z1 and Z2 clusters"
+type: dataset
+version: "1.0"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+repository-code: "https://github.com/Thanh-Van-2001/cluster-minima-2026"
+authors:
+  - family-names: Nguyen
+    given-names: Thanh Van
+    affiliation: "Tsinghua Shenzhen International Graduate School, Tsinghua University"
+keywords:
+  - cluster
+  - global optimisation
+  - basin hopping
+  - Dzugutov potential
+  - Cambridge Cluster Database

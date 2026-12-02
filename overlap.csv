@@ -1,0 +1,82 @@
+system,N,class,class_meaning,E_CCD,E_ours_lowest_found,E_prior_lowest,prior_reports,xyz_file
+mDzugutov,33,a,new; lowest known; not reported elsewhere,-72.452381,-72.7487751864,,,xyz/mDzugutov_33.xyz
+mDzugutov,35,a,new; lowest known; not reported elsewhere,-77.118793,-77.4787742096,,,xyz/mDzugutov_35.xyz
+mDzugutov,45,a,new; lowest known; not reported elsewhere,-102.895923,-103.1336661285,,,xyz/mDzugutov_45.xyz
+mDzugutov,52,a,new; lowest known; not reported elsewhere,-121.631919,-121.6391424958,,,xyz/mDzugutov_52.xyz
+mDzugutov,63,a,new; lowest known; not reported elsewhere,-151.018937,-151.7013686676,,,xyz/mDzugutov_63.xyz
+mDzugutov,64,a,new; lowest known; not reported elsewhere,-153.212907,-154.0809756612,,,xyz/mDzugutov_64.xyz
+mDzugutov,65,a,new; lowest known; not reported elsewhere,-155.955677,-156.3593798149,,,xyz/mDzugutov_65.xyz
+mDzugutov,66,a,new; lowest known; not reported elsewhere,-158.687752,-159.2570919924,,,xyz/mDzugutov_66.xyz
+mDzugutov,67,a,new; lowest known; not reported elsewhere,-161.395812,-161.5561467698,,,xyz/mDzugutov_67.xyz
+mDzugutov,74,c,equal (within 1e-6) to an earlier report; not claimed,-180.982763,-180.9875532166,-180.9875532166,"Olivier, Zenodo 10.5281/zenodo.23775350 (29 Oct 2026) E=-180.987553; GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-180.987553",
+mDzugutov,79,a,new; lowest known; not reported elsewhere,-194.241669,-194.8225541615,,,xyz/mDzugutov_79.xyz
+mDzugutov,80,a,new; lowest known; not reported elsewhere,-196.619379,-197.2452092821,,,xyz/mDzugutov_80.xyz
+mDzugutov,81,a,new; lowest known; not reported elsewhere,-199.060782,-199.5774809171,,,xyz/mDzugutov_81.xyz
+mDzugutov,82,a,new; lowest known; not reported elsewhere,-201.479005,-202.3787932315,,,xyz/mDzugutov_82.xyz
+mDzugutov,83,a,new; lowest known; not reported elsewhere,-204.196308,-204.7205849236,,,xyz/mDzugutov_83.xyz
+mDzugutov,84,a,new; lowest known; not reported elsewhere,-206.897985,-207.0526363245,,,xyz/mDzugutov_84.xyz
+mDzugutov,87,a,new; lowest known; not reported elsewhere,-214.757546,-214.9388177945,,,xyz/mDzugutov_87.xyz
+mDzugutov,97,a,new; lowest known; not reported elsewhere,-242.517148,-243.0132288938,,,xyz/mDzugutov_97.xyz
+mDzugutov,98,a,new; lowest known; not reported elsewhere,-244.805836,-245.4413776029,,,xyz/mDzugutov_98.xyz
+mDzugutov,99,a,new; lowest known; not reported elsewhere,-247.234168,-247.7894271939,,,xyz/mDzugutov_99.xyz
+mDzugutov,100,a,new; lowest known; not reported elsewhere,-249.881880,-249.9967250906,,,xyz/mDzugutov_100.xyz
+mDzugutov,103,a,new; lowest known; not reported elsewhere,-257.529456,-257.8419034308,,,xyz/mDzugutov_103.xyz
+mDzugutov,113,a,new; lowest known; not reported elsewhere,-285.961400,-286.0675318475,,,xyz/mDzugutov_113.xyz
+mDzugutov,114,a,new; lowest known; not reported elsewhere,-288.167084,-288.4992401730,,,xyz/mDzugutov_114.xyz
+mDzugutov,132,a,new; lowest known; not reported elsewhere,-338.546275,-338.8016020066,,,xyz/mDzugutov_132.xyz
+mDzugutov,133,a,new; lowest known; not reported elsewhere,-340.992261,-341.0759203223,,,xyz/mDzugutov_133.xyz
+mDzugutov,134,b,new; lowest known; lower than an earlier report,-343.386067,-343.5932569474,-343.3900404390,"Olivier, Zenodo 10.5281/zenodo.23775350 (29 Oct 2026) E=-343.390040; GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-343.390040",xyz/mDzugutov_134.xyz
+mDzugutov,135,a,new; lowest known; not reported elsewhere,-345.725412,-346.6696678151,,,xyz/mDzugutov_135.xyz
+mDzugutov,136,a,new; lowest known; not reported elsewhere,-347.997584,-348.9723512379,,,xyz/mDzugutov_136.xyz
+mDzugutov,137,a,new; lowest known; not reported elsewhere,-350.766455,-351.2728900857,,,xyz/mDzugutov_137.xyz
+mDzugutov,142,a,new; lowest known; not reported elsewhere,-365.379193,-365.3793776567,,,xyz/mDzugutov_142.xyz
+mDzugutov,147,a,new; lowest known; not reported elsewhere,-379.563552,-379.7071682521,,,xyz/mDzugutov_147.xyz
+mDzugutov,169,a,new; lowest known; not reported elsewhere,-441.177936,-441.2872183483,,,xyz/mDzugutov_169.xyz
+mDzugutov,177,c,equal (within 1e-6) to an earlier report; not claimed,-462.579581,-462.5826604786,-462.5826604786,"Olivier, Zenodo 10.5281/zenodo.23775350 (29 Oct 2026) E=-462.582660; GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-462.582660",
+mDzugutov,186,b,new; lowest known; lower than an earlier report,-487.786110,-487.9380054845,-487.8577757524,"Olivier, Zenodo 10.5281/zenodo.23775350 (29 Oct 2026) E=-487.857776",xyz/mDzugutov_186.xyz
+mDzugutov,204,a,new; lowest known; not reported elsewhere,-539.315770,-539.4299869517,,,xyz/mDzugutov_204.xyz
+mDzugutov,205,a,new; lowest known; not reported elsewhere,-541.535988,-541.7905143896,,,xyz/mDzugutov_205.xyz
+mDzugutov,206,a,new; lowest known; not reported elsewhere,-543.802452,-543.9806540202,,,xyz/mDzugutov_206.xyz
+mDzugutov,208,a,new; lowest known; not reported elsewhere,-548.701906,-548.7567993647,,,xyz/mDzugutov_208.xyz
+mDzugutov,222,a,new; lowest known; not reported elsewhere,-588.366881,-588.5149298343,,,xyz/mDzugutov_222.xyz
+mDzugutov,223,a,new; lowest known; not reported elsewhere,-590.518248,-590.7858464717,,,xyz/mDzugutov_223.xyz
+mDzugutov,241,b,new; lowest known; lower than an earlier report,-641.793084,-642.0250059867,-641.7941625208,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-641.794163",xyz/mDzugutov_241.xyz
+mDzugutov,242,a,new; lowest known; not reported elsewhere,-644.161788,-644.2212128439,,,xyz/mDzugutov_242.xyz
+mDzugutov,244,a,new; lowest known; not reported elsewhere,-648.815448,-648.9357132008,,,xyz/mDzugutov_244.xyz
+Z1,38,c,equal (within 1e-6) to an earlier report; not claimed,-99.874893,-100.1301837463,-100.1301837463,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-100.130184",
+Z1,42,c,equal (within 1e-6) to an earlier report; not claimed,-111.113917,-111.1739767527,-111.1739767527,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-111.173977",
+Z1,44,c,equal (within 1e-6) to an earlier report; not claimed,-116.579062,-116.8727164354,-116.8727164354,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-116.872716",
+Z1,47,a,new; lowest known; not reported elsewhere,-125.544082,-125.6148528132,,,xyz/Z1_47.xyz
+Z1,54,c,equal (within 1e-6) to an earlier report; not claimed,-146.333923,-146.3500928888,-146.3500928888,"Olivier, Zenodo 10.5281/zenodo.23775350 (29 Oct 2026) E=-146.350093; GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-146.350093",
+Z1,56,a,new; lowest known; not reported elsewhere,-152.301798,-152.3091667637,,,xyz/Z1_56.xyz
+Z1,57,a,new; lowest known; not reported elsewhere,-154.749296,-154.7667537766,,,xyz/Z1_57.xyz
+Z1,62,a,new; lowest known; not reported elsewhere,-168.159905,-168.3058133580,,,xyz/Z1_62.xyz
+Z1,63,a,new; lowest known; not reported elsewhere,-170.671345,-170.7141742379,,,xyz/Z1_63.xyz
+Z1,65,e,improved only by an earlier report; we did not reach it,-176.220446,-176.2204460000,-176.4054458998,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-176.405446",
+Z1,67,c,equal (within 1e-6) to an earlier report; not claimed,-182.418355,-182.6367678185,-182.6367678185,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-182.636768",
+Z1,68,c,equal (within 1e-6) to an earlier report; not claimed,-185.275450,-185.3634223842,-185.3634223842,"Olivier, Zenodo 10.5281/zenodo.23775350 (29 Oct 2026) E=-185.363422; GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-185.363422",
+Z1,74,c,equal (within 1e-6) to an earlier report; not claimed,-202.558045,-202.8773603525,-202.8773603525,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-202.877360",
+Z1,75,c,equal (within 1e-6) to an earlier report; not claimed,-205.448065,-205.8062213765,-205.8062213765,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-205.806221",
+Z1,76,c,equal (within 1e-6) to an earlier report; not claimed,-208.375341,-208.6187854827,-208.6187854827,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-208.618785",
+Z2,35,c,equal (within 1e-6) to an earlier report; not claimed,-92.270480,-92.2845205484,-92.2845205484,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-92.284521",
+Z2,40,a,new; lowest known; not reported elsewhere,-105.793804,-105.8152542293,,,xyz/Z2_40.xyz
+Z2,43,e,improved only by an earlier report; we did not reach it,-113.534760,-113.5347600000,-113.9462385535,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-113.946239",
+Z2,45,a,new; lowest known; not reported elsewhere,-119.765131,-119.8094493210,,,xyz/Z2_45.xyz
+Z2,47,a,new; lowest known; not reported elsewhere,-124.643068,-124.7459826852,,,xyz/Z2_47.xyz
+Z2,48,a,new; lowest known; not reported elsewhere,-127.608371,-127.7302186002,,,xyz/Z2_48.xyz
+Z2,49,a,new; lowest known; not reported elsewhere,-130.709014,-130.7712342920,,,xyz/Z2_49.xyz
+Z2,53,a,new; lowest known; not reported elsewhere,-141.027989,-141.2423032845,,,xyz/Z2_53.xyz
+Z2,56,d,an earlier report is lower than ours; not claimed,-148.936593,-149.0889182067,-149.2304029122,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-149.230403",
+Z2,59,b,new; lowest known; lower than an earlier report,-157.230650,-157.4439889542,-157.2398070632,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-157.239807",xyz/Z2_59.xyz
+Z2,63,a,new; lowest known; not reported elsewhere,-168.183340,-168.2411630350,,,xyz/Z2_63.xyz
+Z2,64,a,new; lowest known; not reported elsewhere,-171.393944,-171.5068236926,,,xyz/Z2_64.xyz
+Z2,66,a,new; lowest known; not reported elsewhere,-176.454127,-176.6661742566,,,xyz/Z2_66.xyz
+Z2,67,a,new; lowest known; not reported elsewhere,-178.831638,-179.2372631206,,,xyz/Z2_67.xyz
+Z2,68,a,new; lowest known; not reported elsewhere,-181.526788,-181.7887226389,,,xyz/Z2_68.xyz
+Z2,69,d,an earlier report is lower than ours; not claimed,-184.286813,-184.2892474217,-184.6267084484,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-184.626708",
+Z2,72,a,new; lowest known; not reported elsewhere,-192.621016,-192.8436128556,,,xyz/Z2_72.xyz
+Z2,73,a,new; lowest known; not reported elsewhere,-195.425747,-195.4655212268,,,xyz/Z2_73.xyz
+Z2,74,a,new; lowest known; not reported elsewhere,-198.085004,-198.1252807308,,,xyz/Z2_74.xyz
+Z2,76,a,new; lowest known; not reported elsewhere,-203.939219,-203.9792362335,,,xyz/Z2_76.xyz
+Z2,79,a,new; lowest known; not reported elsewhere,-212.027576,-212.0702929255,,,xyz/Z2_79.xyz
+Z2,80,d,an earlier report is lower than ours; not claimed,-213.815040,-214.1317270568,-214.1928466441,"GitHub PR #375 (elder-plinius/V3R1T4S, 18 Oct 2026) E=-214.192847",
