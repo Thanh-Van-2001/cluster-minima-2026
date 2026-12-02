@@ -1,5 +1,7 @@
 # New putative global minima for modified-Dzugutov, Z1 and Z2 clusters
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760234.svg)](https://doi.org/10.5281/zenodo.24760234)
+
 Thanh Van Nguyen, Tsinghua Shenzhen International Graduate School, Tsinghua University
 (rwc26@mails.tsinghua.edu.cn), with AI assistance (Claude, Anthropic).
 
@@ -91,4 +93,5 @@ and 44 structures (class c above) and our class-a Z1 N = 47 structure.
 ## How to cite
 
 Thanh Van Nguyen, "New putative global minima for modified-Dzugutov, Z1 and Z2 clusters" (dataset),
-version 1.0, 3 December 2026, https://github.com/Thanh-Van-2001/cluster-minima-2026 (a Zenodo DOI will be added here).
+version 1.0, 3 December 2026. Zenodo, doi:10.5281/zenodo.24760235 (this version); doi:10.5281/zenodo.24760234 (all versions).
+Source: https://github.com/Thanh-Van-2001/cluster-minima-2026

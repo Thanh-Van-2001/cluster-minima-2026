@@ -5,6 +5,7 @@ type: dataset
 version: "1.0"
 date-released: "2026-12-03"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24760234
 repository-code: "https://github.com/Thanh-Van-2001/cluster-minima-2026"
 authors:
   - family-names: Nguyen
